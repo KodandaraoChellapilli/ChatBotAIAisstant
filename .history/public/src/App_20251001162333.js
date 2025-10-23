@@ -1,0 +1,9 @@
+import { useState } from "react";
+[products, updateProducts] = useState([]);
+//state variable proiducts length is greater than zero, how many products are there we need to reder pproductcard, if there is no length then we need to use no data or fetching
+
+function App() {
+  return <h1>Product List</h1>;
+}
+
+export default App;
